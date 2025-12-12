@@ -13,12 +13,12 @@ Visit my [Google Scholar](https://scholar.google.com/citations?user=zYVEyL4AAAAJ
 
 *Meenatchi Sundaram Muthu Selva Annamalai*, Borja Balle, Jamie Hayes, Georgios Kaissis, Emiliano De Cristofaro  
 **The Hitchhiker’s Guide to Efficient, End-to-End, and Tight DP Auditing**  
-4th IEEE Conference on Secure and Trustworthy Machine Learning (SaTML 2026)
+4th IEEE Conference on Secure and Trustworthy Machine Learning (SaTML 2026)  
 [pdf](https://www.arxiv.org/pdf/2506.16666){: .btn--danger}{:target="_blank"}  
 
 *Meenatchi Sundaram Muthu Selva Annamalai*, Borja Balle, Jamie Hayes, Emiliano De Cristofaro  
 **To Shuffle or not to Shuffle: Auditing DP-SGD with Shuffling**  
-33rd Network and Distributed System Security Symposium (NDSS 2026)
+33rd Network and Distributed System Security Symposium (NDSS 2026)  
 [pdf](https://arxiv.org/abs/2411.10614){: .btn--danger}{:target="_blank"}  
 
 ### 2025
@@ -30,7 +30,7 @@ Preprint
 
 Jamie Hayes, Ilia Shumailov, Christopher A. Choquette-Choo, Matthew Jagielski, George Kaissis, Katherine Lee, Milad Nasr, Sahra Ghalebikesabi, Niloofar Mireshghallah, *Meenatchi Sundaram Muthu Selva Annamalai*, Igor Shilov, Matthieu Meeus, Yves-Alexandre de Montjoye, Franziska Boenisch, Adam Dziedzic, A. Feder Cooper
 **Exploring the Limits of Strong Membership Inference Attacks on Large Language Models**  
-39th Conference on Neural Information Processing Systems (NeurIPS 2025)
+39th Conference on Neural Information Processing Systems (NeurIPS 2025)  
 [pdf](https://openreview.net/pdf?id=x0i7wvRLHK){: .btn--danger}{:target="_blank"}  
 
 Georgi Ganev, *Meenatchi Sundaram Muthu Selva Annamalai*, Sofiane Mahou, Emiliano De Cristofaro  
