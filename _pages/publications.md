@@ -11,6 +11,11 @@ Visit my [Google Scholar](https://scholar.google.com/citations?user=zYVEyL4AAAAJ
 
 ### 2026
 
+*Meenatchi Sundaram Muthu Selva Annamalai*, Emiliano De Cristofaro, Peter Kairouz  
+**CLIOPATRA: Extracting Private Information from LLM Insights**  
+Under Review  
+[pdf](https://arxiv.org/pdf/2603.09781){: .btn--danger}{:target="_blank"}  
+
 *Meenatchi Sundaram Muthu Selva Annamalai*, Borja Balle, Jamie Hayes, Georgios Kaissis, Emiliano De Cristofaro  
 **The Hitchhiker’s Guide to Efficient, End-to-End, and Tight DP Auditing**  
 4th IEEE Conference on Secure and Trustworthy Machine Learning (SaTML 2026)  
@@ -28,7 +33,7 @@ Marika Swanberg, *Meenatchi Sundaram Muthu Selva Annamalai*, Jamie Hayes, Borja 
 Preprint  
 [pdf](https://arxiv.org/pdf/2507.08158){: .btn--danger}{:target="_blank"}  
 
-Jamie Hayes, Ilia Shumailov, Christopher A. Choquette-Choo, Matthew Jagielski, George Kaissis, Katherine Lee, Milad Nasr, Sahra Ghalebikesabi, Niloofar Mireshghallah, *Meenatchi Sundaram Muthu Selva Annamalai*, Igor Shilov, Matthieu Meeus, Yves-Alexandre de Montjoye, Franziska Boenisch, Adam Dziedzic, A. Feder Cooper
+Jamie Hayes, Ilia Shumailov, Christopher A. Choquette-Choo, Matthew Jagielski, George Kaissis, Katherine Lee, Milad Nasr, Sahra Ghalebikesabi, Niloofar Mireshghallah, *Meenatchi Sundaram Muthu Selva Annamalai*, Igor Shilov, Matthieu Meeus, Yves-Alexandre de Montjoye, Franziska Boenisch, Adam Dziedzic, A. Feder Cooper  
 **Exploring the Limits of Strong Membership Inference Attacks on Large Language Models**  
 39th Conference on Neural Information Processing Systems (NeurIPS 2025)  
 [pdf](https://openreview.net/pdf?id=x0i7wvRLHK){: .btn--danger}{:target="_blank"}  
