@@ -11,10 +11,20 @@ Visit my [Google Scholar](https://scholar.google.com/citations?user=zYVEyL4AAAAJ
 
 ### 2026
 
+*Meenatchi Sundaram Muthu Selva Annamalai*, Jonas Guan, Tom Blanchard, Guozhen Ding, Kelvin Yuxiang Huang, Hengrui Jia, Kexin Li, Yixuan Tang, Yuqin Yan, Zixu Zhou, Ilya Grishchenko, David Lie, Thomas Ristenpart, Gururaj Saileshwar, Nicolas Papernot
+**AI Containment: A Systems Security Perspective**  
+Preprint  
+[pdf](https://arxiv.org/pdf/2612.10171v1){: .btn--danger}{:target="_blank"}  
+
 *Meenatchi Sundaram Muthu Selva Annamalai*, Emiliano De Cristofaro, Peter Kairouz  
 **CLIOPATRA: Extracting Private Information from LLM Insights**  
-Under Review  
-[pdf](https://arxiv.org/pdf/2603.09781){: .btn--danger}{:target="_blank"}  
+40th Conference on Neural Information Processing Systems (NeurIPS 2026)  
+[pdf](https://openreview.net/pdf?id=SNNm5MJ9dg){: .btn--danger}{:target="_blank"}  
+
+Marika Swanberg, *Meenatchi Sundaram Muthu Selva Annamalai*, Jamie Hayes, Borja Balle, Adam Smith  
+**Beyond the Worst Case: Extending Differential Privacy Guarantees to Realistic Adversaries**  
+40th Conference on Neural Information Processing Systems (NeurIPS 2026)  
+[pdf](https://openreview.net/pdf?id=Jt45l0WVtc){: .btn--danger}{:target="_blank"}  
 
 *Meenatchi Sundaram Muthu Selva Annamalai*, Borja Balle, Jamie Hayes, Georgios Kaissis, Emiliano De Cristofaro  
 **The Hitchhiker’s Guide to Efficient, End-to-End, and Tight DP Auditing**  
@@ -27,11 +37,6 @@ Under Review
 [pdf](https://arxiv.org/abs/2411.10614){: .btn--danger}{:target="_blank"}  
 
 ### 2025
-
-Marika Swanberg, *Meenatchi Sundaram Muthu Selva Annamalai*, Jamie Hayes, Borja Balle, Adam Smith  
-**Beyond the Worst Case: Extending Differential Privacy Guarantees to Realistic Adversaries**  
-Preprint  
-[pdf](https://arxiv.org/pdf/2507.08158){: .btn--danger}{:target="_blank"}  
 
 Jamie Hayes, Ilia Shumailov, Christopher A. Choquette-Choo, Matthew Jagielski, George Kaissis, Katherine Lee, Milad Nasr, Sahra Ghalebikesabi, Niloofar Mireshghallah, *Meenatchi Sundaram Muthu Selva Annamalai*, Igor Shilov, Matthieu Meeus, Yves-Alexandre de Montjoye, Franziska Boenisch, Adam Dziedzic, A. Feder Cooper  
 **Exploring the Limits of Strong Membership Inference Attacks on Large Language Models**  
