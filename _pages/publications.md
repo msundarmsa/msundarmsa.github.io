@@ -11,7 +11,7 @@ Visit my [Google Scholar](https://scholar.google.com/citations?user=zYVEyL4AAAAJ
 
 ### 2026
 
-*Meenatchi Sundaram Muthu Selva Annamalai*, Jonas Guan, Tom Blanchard, Guozhen Ding, Kelvin Yuxiang Huang, Hengrui Jia, Kexin Li, Yixuan Tang, Yuqin Yan, Zixu Zhou, Ilya Grishchenko, David Lie, Thomas Ristenpart, Gururaj Saileshwar, Nicolas Papernot
+*Meenatchi Sundaram Muthu Selva Annamalai*, Jonas Guan, Tom Blanchard, Guozhen Ding, Kelvin Yuxiang Huang, Hengrui Jia, Kexin Li, Yixuan Tang, Yuqin Yan, Zixu Zhou, Ilya Grishchenko, David Lie, Thomas Ristenpart, Gururaj Saileshwar, Nicolas Papernot  
 **AI Containment: A Systems Security Perspective**  
 Preprint  
 [pdf](https://arxiv.org/pdf/2612.10171v1){: .btn--danger}{:target="_blank"}  
