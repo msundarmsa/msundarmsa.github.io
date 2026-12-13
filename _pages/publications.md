@@ -18,11 +18,11 @@ Preprint
 
 *Meenatchi Sundaram Muthu Selva Annamalai*, Emiliano De Cristofaro, Peter Kairouz  
 **CLIOPATRA: Extracting Private Information from LLM Insights**  
-40th Conference on Neural Information Processing Systems (NeurIPS 2026)  
+40th Conference on Neural Information Processing Systems (NeurIPS 2026) <span class="badge-oral">Oral · top 0.4%</span>  
 [pdf](https://openreview.net/pdf?id=SNNm5MJ9dg){: .btn--danger}{:target="_blank"}  
 
 Marika Swanberg, *Meenatchi Sundaram Muthu Selva Annamalai*, Jamie Hayes, Borja Balle, Adam Smith  
-**Beyond the Worst Case: Extending Differential Privacy Guarantees to Realistic Adversaries**  
+**A Unified Framework for Adversary-Aware Differential Privacy Bounds**  
 40th Conference on Neural Information Processing Systems (NeurIPS 2026)  
 [pdf](https://openreview.net/pdf?id=Jt45l0WVtc){: .btn--danger}{:target="_blank"}  
 
